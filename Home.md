@@ -15,7 +15,7 @@ Hierzu kann der Service der Kneipentour benutzt werden. Er erlaubt den Benutzer 
 - Client (Barbesitzer, Barbesucher)<br/>
 - Bars<br/>
 - einzelne Bar<br/>
-- Bargegebenheiten (Sitzplätze, Adresse, Öffnungszeiten, Karte, Events, Preisniveu, Bilder, eingeschränkte Wochenfunktion)<br/>
-- Ressesion<br/>
+- Bargegebenheiten (Sitzplätze, Adresse, Öffnungszeiten, Karte, Events, Preisniveau, Bilder, eingeschränkte Wochenfunktion)<br/>
+- Rezession<br/>
 - GPS-Daten<br/>
 
