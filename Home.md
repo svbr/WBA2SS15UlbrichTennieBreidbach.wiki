@@ -12,7 +12,7 @@ Jedoch wenn Sie und ihre Freunde sich mittels einer APP informieren können ob d
 Hierzu kann der Service der Kneipentour benutzt werden. Er erlaubt den Benutzer das Abrufen von Daten bezüglich der freien Sitzplätze und anderen Gegebenheiten wie z.B. Happy Hour oder Live Musik. Auch kann man über den Service nachgucken, ob in der Umgebung des Standorts der Person weitere Bars vorhanden sind. Falls der User sich von anderen Standorten Informieren will, können manuelle Einstellung vorgenommen werden. Die Informationen werden von den Barbetreibern selbst verwaltet, jedoch kann der User eine CheckIN/CHeckOUT-Funktion benutzen.
 
 **Ressourcen**<br/>
-- CLient (Barbesitzer, Barbesucher)<br/>
+- Client (Barbesitzer, Barbesucher)<br/>
 - Bars<br/>
 - einzelne Bar<br/>
 - Bargegebenheiten (Sitzplätze, Adresse, Öffnungszeiten, Karte, Events, Preisniveu, Bilder, eingeschränkte Wochenfunktion)<br/>
