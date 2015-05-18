@@ -22,7 +22,7 @@ Bar<br/>
 - Behindertengerecht *int
 - Gegebenheiten *String
 
-**Funktionen**
+**Funktionen**<br/>
 Client (Besucher)<br/>
 - Rezession-Funktion
 - CheckIN/CheckOUT-Funktion
