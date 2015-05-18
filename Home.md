@@ -13,14 +13,14 @@ Hierzu kann der Service der Kneipentour benutzt werden. Er erlaubt den Benutzer 
 
 **Ressourcen**<br/>
 Bar<br/>
-	- Sitzplätze (Stehplätze) *int
-	- Öffnungszeiten *String
-	- Adresse *String
-	- Typ *String
-	- Angebot (Karte/Preise) *Liste?
-	- Events *Liste?
-	- Behindertengerecht *int
-	- Gegebenheiten *String
+- Sitzplätze (Stehplätze) *int
+- Öffnungszeiten *String
+- Adresse *String
+- Typ *String
+- Angebot (Karte/Preise) *Liste?
+- Events *Liste?
+- Behindertengerecht *int
+- Gegebenheiten *String
 
 **Funktionen**
 Client (Besucher)<br/>
@@ -33,7 +33,7 @@ Client (Besucher)<br/>
 - Filter-/Suchfunktion
 
 Client (Barbesitzer)<br/>
-	- Sitzplatzbelegungsfunktion
-	- Bilder-Upload-Funktion
+- Sitzplatzbelegungsfunktion
+- Bilder-Upload-Funktion
 
 
