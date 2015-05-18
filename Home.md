@@ -24,13 +24,13 @@ Bar<br/>
 
 **Funktionen**
 Client (Besucher)<br/>
-	- Rezession-Funktion
-	- CheckIN/CheckOUT-Funktion
-	- GPS-Funktion
-	- Bilder-Upload-Funktion
-	- Historie-Funktion
-	- Favoritenlisten-Funktion
-	- Filter-/Suchfunktion
+- Rezession-Funktion
+- CheckIN/CheckOUT-Funktion
+- GPS-Funktion
+- Bilder-Upload-Funktion
+- Historie-Funktion
+- Favoritenlisten-Funktion
+- Filter-/Suchfunktion
 
 Client (Barbesitzer)<br/>
 	- Sitzplatzbelegungsfunktion
