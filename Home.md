@@ -40,16 +40,16 @@ Client (Barbesitzer)<br/>
 
 **TODO**<br/>
 post<br/>
-Anlegen eines Barbesitzers (post)<br/>
+-Anlegen eines Barbesitzers (post)<br/>
 Anlegen eines Users (post)<br/>
-Bar Details anlegen (post)<br/>
+-Bar Details anlegen (post)<br/>
 Events auf ein Datum anlegen (post)<br/>
 Karte anlegen (post)<br/>
 Getränke hinzufügen (post)<br/>
-Typ anlegen (post)<br/>
-Behindertengerecht hinzufügen (post)<br/>
+-Typ anlegen (post)<br/>
+-Behindertengerecht hinzufügen (post)<br/>
 Öffnungszeiten anlegen (post)<br/>
-Gegebenheiten anlegen (post)<br/>
+-Gegebenheiten anlegen (post)<br/>
 <br/>
 put<br/>
 Sitzplätze aktualisieren (put)<br/>
