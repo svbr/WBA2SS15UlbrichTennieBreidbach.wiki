@@ -53,7 +53,7 @@ Events auf ein Datum anlegen (post)<br/>
 <br/>
 put<br/>
 Sitzplätze aktualisieren (put)<br/>
-User -> CheckIn/Out function (put)<br/>
+[User -> CheckIn/Out function (put)]<br/>
 Öffnungszeiten bearbeiten (put)<br/>
 <br/>
 get<br/>
