@@ -58,7 +58,7 @@ Sitzplätze aktualisieren (put)<br/>
 <br/>
 get<br/>
 Sitzplätze abrufen (get)<br/>
-Events abfragen auf ein aktuelles Datum (get)<br/>
+?Events abfragen auf ein aktuelles Datum (get)<br/>
 -Typ abfragen (get)<br/>
 -Behindertengerecht abfragen (get)<br/>
 -Gegebenheiten abfragen (get)<br/>
