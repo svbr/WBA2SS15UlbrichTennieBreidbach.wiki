@@ -65,7 +65,7 @@ Sitzplätze abrufen (get)<br/>
 <br/>
 Implementierung<br/>
 [Rechtezuweisung der User (Implementierung)]<br/>
-Überprüfung ob alle Sitzplätze legt sind (Implementierung)<br/>
+Überprüfung ob alle Sitzplätze belegt sind (Implementierung)<br/>
 -aktuelles Datum abfragen (Implementierung)<br/>
 -Öffnungszeiten mit aktuellem Datum überprüfen (Implementierung)<br/>
 
