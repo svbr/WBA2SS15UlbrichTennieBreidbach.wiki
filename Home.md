@@ -73,11 +73,11 @@ aktuelles Datum abfragen (Implementierung)<br/>
 
 Ressource | Methode | Semantik | content-type(req) | content-type(res)
 --- | --- | --- | --- | ---
-/user | push | Anlegen eines Users | application/json | application/json
-/user/:id/bars | push | Anlegen einer Bar | application/json | application/json
-/bars/:id/details | push | Anlegen der Details einer Bar | application/json | application/json
-/bars/:id/oeffnungszeiten | push | Anlegen der Öffnungszeiten einer Bar | application/json | application/json
-/bars/:id/karte | push | Anlegen einer Karte | application/json | application/json
+/user | post | Anlegen eines Users | application/json | application/json
+/user/:id/bars | post | Anlegen einer Bar | application/json | application/json
+/bars/:id/details | post | Anlegen der Details einer Bar | application/json | application/json
+/bars/:id/oeffnungszeiten | post | Anlegen der Öffnungszeiten einer Bar | application/json | application/json
+/bars/:id/karte | post | Anlegen einer Karte | application/json | application/json
 /user/:id | get | Ausgabe des Users | application/json | application/json
 /bars/:id | get | Ausgabe der Bar | application/json | application/json
 /bars/:id/details | get | Ausgabe der Details einer Bar | application/json | application/json
