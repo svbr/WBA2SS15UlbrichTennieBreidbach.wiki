@@ -41,14 +41,14 @@ Client (Barbesitzer)<br/>
 **TODO**<br/>
 post<br/>
 -Anlegen eines Barbesitzers (post)<br/>
-Anlegen eines Users (post)<br/>
+-Anlegen eines Users (post)<br/>
 -Bar Details anlegen (post)<br/>
 Events auf ein Datum anlegen (post)<br/>
-Karte anlegen (post)<br/>
-Getränke hinzufügen (post)<br/>
+-Karte anlegen (post)<br/>
+-Getränke hinzufügen (post)<br/>
 -Typ anlegen (post)<br/>
 -Behindertengerecht hinzufügen (post)<br/>
-Öffnungszeiten anlegen (post)<br/>
+-Öffnungszeiten anlegen (post)<br/>
 -Gegebenheiten anlegen (post)<br/>
 <br/>
 put<br/>
@@ -59,9 +59,9 @@ User -> CheckIn/Out function (put)<br/>
 get<br/>
 Sitzplätze abrufen (get)<br/>
 Events abfragen auf ein aktuelles Datum (get)<br/>
-Typ abfragen (get)<br/>
-Behindertengerecht abfragen (get)<br/>
-Gegebenheiten abfragen (get)<br/>
+-Typ abfragen (get)<br/>
+-Behindertengerecht abfragen (get)<br/>
+-Gegebenheiten abfragen (get)<br/>
 <br/>
 Implementierung<br/>
 Rechtezuweisung der User (Implementierung)<br/>
