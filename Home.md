@@ -57,7 +57,7 @@ put<br/>
 [Öffnungszeiten bearbeiten (put)]<br/>
 <br/>
 get<br/>
-Sitzplätze abrufen (get)<br/>
+-Sitzplätze abrufen (get)<br/>
 ?Events abfragen auf ein aktuelles Datum (get)<br/>
 -Typ abfragen (get)<br/>
 -Behindertengerecht abfragen (get)<br/>
@@ -65,7 +65,7 @@ Sitzplätze abrufen (get)<br/>
 <br/>
 Implementierung<br/>
 [Rechtezuweisung der User (Implementierung)]<br/>
-Überprüfung ob alle Sitzplätze belegt sind (Implementierung)<br/>
+-Überprüfung ob alle Sitzplätze belegt sind (Implementierung)<br/>
 -aktuelles Datum abfragen (Implementierung)<br/>
 -Öffnungszeiten mit aktuellem Datum überprüfen (Implementierung)<br/>
 
