@@ -52,9 +52,9 @@ post<br/>
 -Gegebenheiten anlegen (post)<br/>
 <br/>
 put<br/>
-Sitzplätze aktualisieren (put)<br/>
+-Sitzplätze aktualisieren (put)<br/>
 [User -> CheckIn/Out function (put)]<br/>
-Öffnungszeiten bearbeiten (put)<br/>
+[Öffnungszeiten bearbeiten (put)]<br/>
 <br/>
 get<br/>
 Sitzplätze abrufen (get)<br/>
