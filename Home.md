@@ -70,6 +70,7 @@ aktuelles Datum abfragen (Implementierung)<br/>
 Öffnungszeiten mit aktuellem Datum überprüfen (Implementierung)<br/>
 
 **Spezifikation der Rest-Webservice**<br/>
+
 Ressource | Methode | Semantik | content-type(req) | content-type(res)
 --- | --- | --- | --- | ---
 /user | push | Anlegen eines Users | application/json | application/json
