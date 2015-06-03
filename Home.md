@@ -69,4 +69,7 @@ Rechtezuweisung der User (Implementierung)<br/>
 aktuelles Datum abfragen (Implementierung)<br/>
 Öffnungszeiten mit aktuellem Datum überprüfen (Implementierung)<br/>
 
-
+|    |
+|Test|
+|----|
+|bla |
