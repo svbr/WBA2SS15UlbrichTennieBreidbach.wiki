@@ -78,7 +78,16 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /bars/{:id}/details | post | Anlegen der Details einer Bar | application/json | application/json
 /bars/{:id}/oeffnungszeiten | post | Anlegen der Öffnungszeiten einer Bar | application/json | application/json
 /bars/{:id}/karte | post | Anlegen einer Karte | application/json | application/json
-/user/{:id}| get | Ausgabe des Users | application/json | application/json
-/bars/{:id}| get | Ausgabe der Bar | application/json | application/json
-/bars/{:id}/details | get | Ausgabe der Details einer Bar | application/json | application/json
-/bars/{:id}/karte | get | Ausgabe der Karte | application/json | application/json
+/bars/{:id}/sitzplaetze | post | Anlegen der Sitzplätze einer Bar | application/json | application/json
+/bars/{:id}/events | post | Anlegen der Events einer Bar | application/json | application/json
+/bars/{:id}/sitzplaetze | put | Aktuallisieren der Sitzplätze einer Bar | application/json | application/json
+/user/{:id}| get | Abfragen des Users | application/json | application/json
+/bars/{:id}| get | Abfragen der Bar | application/json | application/json
+/bars/{:id}/details | get | Abfragen der Details einer Bar | application/json | application/json
+/bars/{:id}/karte | get | Abfragen der Karte | application/json | application/json
+/bars/{:id}/oeffnungszeiten | get | Abfragen der Öffnungszeiten einer Bar | application/json | application/json
+/bars/{:id}/aktuell | get | Abfragen der aktuellen Daten einer Bar | application/json | application/json
+/bars/{:id}/sitzplaetze | get | Abfragen der Sitzplaetze einer Bar | application/json | application/json
+/bars/{:id}/evnets | get | Abfragen der Events einer Bar | application/json | application/json
+/bars/{:id} | delete | Löschen einer Bar | application/json | application/json
+/user/{:id} | delete | Löschen eines Users | application/json | application/json
