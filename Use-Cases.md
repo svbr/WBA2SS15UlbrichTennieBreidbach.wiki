@@ -1,6 +1,6 @@
 # Use Cases
 
-use case Bars in Umgebung ausgeben</br>
+use case Bars in Umgebung ausgeben<br/>
 actors user(Barbesucher)</br>
 precondition User registriert UND user angemeldet UND volle Bar</br>
 main flow</br>
