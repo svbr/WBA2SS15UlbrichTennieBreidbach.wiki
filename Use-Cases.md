@@ -16,7 +16,7 @@
 **actors** user(Barbesucher)<br/>
 **precondition** user registriert UND user angemeldet<br/>
 **main flow**<br/>
-**1.** include Bars in Umgebung ausgeben<br/> 
+**1. include** Bars in Umgebung ausgeben<br/> 
 **2.** user wählt eine Bar aus der Liste aus <br/>
 **postcondition** Bar ausgewählt<br/>
 **exceptional flow** zu wenig Plätze<br/>
