@@ -7,6 +7,7 @@ Der User gibt die Adresse der vollen Bar in die Suchzeile ein. In Folge dessen w
 <br/>
 **Use Case Bar suchen**<br/>
 Der User gibt den Namen einer Bar in die Suchzeile ein. Daraufhin gibt der Dienstnutzer eine Liste mit allen Treffern (gleicher Name) zurück. Wie schon im Use Case "Bar in Umgebung finden", werden die Ergebnisse in der Liste farbig markiert. Falls kein Treffer gefunden wurde, wird eine Fehlermeldung zurückgegeben.<br/>
+<br/>
 **Use Cases wie in ST**<br/>
 <br/>  
 **Use Case 1**<br/>
