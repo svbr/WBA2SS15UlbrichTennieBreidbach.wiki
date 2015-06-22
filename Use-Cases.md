@@ -6,7 +6,7 @@
 Der User gibt die Adresse der vollen Bar in die Suchzeile ein. In Folge dessen wertet der Dienstnutzer die eingegebene Adresse aus und gibt eine Liste mit Bars in der Umgebung zurück. In dieser Liste werden Bars, mit keinen vorhandenen Sitzplätzen/die nicht geöffnet haben, rot markiert. Bars die wenige freie Sitzplätze und geöffnet haben, werden gelb markiert und geöffnete Bars mit vielen freien Sitzplätzen grün. Nun kann der User anhand dieser Liste eine alternative Bar finden. Falls die volle Bar nicht in der Datenbank registriert ist, wird eine Fehlermeldung zurückgegeben.<br/>
 <br/>
 **Use Case Bar suchen**<br/>
-Der User gibt den Namen einer Bar in die Suchzeile ein. Daraufhin gibt der Dienstnutzer eine Liste mit allen Treffern (gleicher Name) zurück. Wie schon im Use Case "Bar in Umgebung finden", werden die Ergebnisse in der Liste farbig markiert. Falls kein Treffer gefunden wurde, wird eine Fehlermeldung zurückgegeben. Nun kann der User eine der gefundenen Bars auswählen und seine Daten abrufen.<br/>
+Der User gibt den Namen einer Bar in die Suchzeile ein. Daraufhin gibt der Dienstnutzer eine Liste mit allen Treffern (gleicher Name) zurück. Wie schon im Use Case "Bar in Umgebung finden", werden die Ergebnisse in der Liste farbig markiert. Falls kein Treffer gefunden wurde, wird eine Fehlermeldung zurückgegeben. Nun kann der User eine der gefundenen Bars auswählen und ihre Daten abrufen.<br/>
 <br/>
 **Use Cases wie in ST**<br/>
 <br/>  
