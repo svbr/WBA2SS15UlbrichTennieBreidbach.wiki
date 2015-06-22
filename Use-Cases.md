@@ -1,11 +1,11 @@
 # Use Cases
 
-** Use Cases als Text**<br/>
+**Use Cases als Text**<br/>
 <br/>
 **Use Case Bar in Umgebung finden**<br/>
 Der User gibt die Adresse der vollen Bar in die Suchzeile ein. In Folge dessen wertet der Dienstnutzer die eingegebene Adresse aus und gibt eine Liste mit Bars in der Umgebung zurück. In dieser Liste werden Bars, mit keinen vorhandenen Sitzplätzen/die nicht geöffnet haben, rot markiert. Bars die wenige freie Sitzplätze und geöffnet haben, werden gelb markiert und geöffnete Bars mit vielen freien Sitzplätzen grün. Nun kann der User anhand dieser Liste eine alternative Bar finden.
 
-** Use Cases wie in ST**<br/>
+**Use Cases wie in ST**<br/>
 <br/>  
 **Use Case 1**<br/>
 **use case** Bars in Umgebung ausgeben<br/>
