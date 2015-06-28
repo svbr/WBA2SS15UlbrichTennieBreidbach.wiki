@@ -15,6 +15,12 @@ Auch bei der Suche von Bars im Umkreis ergibt sich ein ähnliches Problem. Um Ba
 Eine einfachere wäre, die Suche auf die Stadt einzugrenzen, allerdings ist würde dies den Sinn des Service verfehlen, da Bars "im Umkreis" gesucht werden sollen und nicht am anderen Ende einer Stadt.<br/>
 Wir haben uns deshalb vorerst darauf geeinigt, dieses Problem anhand von Postleitzahlen zu lösen. Dabei werden die Postleitzahlen zusätzlich in der Datenbank in den Informationen zu der Bar (Adresse) gespeichert. Somit kann die Suche in der Datenbank auf eben diese Postleitzahl beschränkt werden und man erhält ein einigermaßen akzeptables Ergebnis.<br/>
 <br/>
+**Filterfunktion**<br/>
+Die Filterfunktion stellte für uns kein Problem da. Dadurch, dass innerhalb eines Datensatzes einer Bar sämtliche Informationen eingespeichert werden und diese auch wieder abgerufen werden können, ist es möglich die Datenbank nach eben diesen gewollt gefilterten Informationen durchzugehen und die passenden Treffer auszugeben.<br/>
+<br/>
 **Check-In/-Out Funktion**<br/>
 Die Check-In/-Out Funktion beinhaltet das gleiche Problem, wie die Suche von Bars im Umkreis, nämlich das einbinden einer GPS-Funktion. Könnte jeder User sich in eine Bar "einchecken", obwohl er sich nichtmal in der passenden Stadt befindet, wäre der Service nicht von großem Nutzen und könnte leicht missbraucht werden. Hierbei können wir allerdings nicht auf Postzahlen zurückgreifen, da der genaue Standort bestimmt werden muss, damit sichergestellt ist, dass der User auch wirklich in der Bar ist.<br/>
 Eine Lösung dieses Problems haben wir bisher nicht gefunden.<br/>
+<br/>
+**Trennung Barbesucher - Barbesitzer**<br/>
+Die Trennung von Barbesucher und Barbesitzer haben wir bisher noch nicht implementiert, da wir uns als Gruppe darüber einig waren, erst einmal die grundlegenden Funktionen, wie z.B. die Suche zu implementieren und dann anschließend eine Unterscheidung zwischen den Benutzern zu machen. Die Grundidee dahinter war es, theoretisch für jeden Benutzer jede Funktion zu implementieren und später anhand eines Paramteres in der Datenbank zu entscheiden, was der entsprechende User für Möglichkeiten hat, mit dem System zu interagieren. Dadurch, dass allerdings das Implementieren der Grundfunktionen an Problemen scheitert, war es uns zeitlich noch nicht möglich diese Unterscheidung einzubinden. Somit ist auch die Historiefunktion, die Favoritenfunktion und die Rezessionsfunktion hintenangestellt und noch nicht implementiert.<br/>
