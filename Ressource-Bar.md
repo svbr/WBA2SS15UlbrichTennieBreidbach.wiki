@@ -1,4 +1,4 @@
-**Bar**
+**Bar**</br>
 Die Ressource Bar stellt die Daten zu einer Bar bereit, die im folgenden genauer erklärt werden.
 
 Sitzplätze (Stehplätze) *int
