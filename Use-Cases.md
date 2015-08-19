@@ -1,12 +1,13 @@
-# Use Cases
+# Use Cases<br/>
 <br/>
 **Use Case 1**<br/>
+<br/>
 **use case** Bar anlegen<br/>
 **actors** user<br/>
 **precondition** user registriert UND user angemeldet<br/>
 **main flow**<br/>
 **1.** user gibt den Namen, die Adresse, die Stadt, den Typ und sonstige Gegebenheiten der Bar, in die entsprechenden Felder ein und betätigt den "add"-Button<br/>
-**2.** user trägt die restlichen Informationen (Öffnungszeiten, Sitzplätze usw.) in die entsprechenden Felder ein.<br/>
+**2.** user trägt die restlichen Informationen (Öffnungszeiten, Sitzplätze usw.) in die entsprechenden Felder ein und betätigt den "add"-Button<br/>
 **postcondition** Bar mit automatisch generierter ID angelegt<br/>
 <br/>
 **use case** alternative Bar auswählen<br/>
