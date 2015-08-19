@@ -1,0 +1,1 @@
+**Hier folgen die Abwägungen und Probleme während der Arbeit am Projekt.**
