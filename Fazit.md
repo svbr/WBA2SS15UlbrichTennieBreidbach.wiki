@@ -1,1 +1,1 @@
-** # Hier kommt das Fazit zu unserem Projekt hin !#**
+**Hier kommt das Fazit zu unserem Projekt hin !**
