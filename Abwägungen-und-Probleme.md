@@ -33,3 +33,8 @@ Ein weiterer Diskussionspunkt innerhalb der Gruppe war die Funktion zum Löschen
 Die Entscheidung traf aus Zeitgründen auf die Lösung, eine solche Funktion nicht zusätzlich zu implementieren. <br/>
 <br/>
 **Suchergebnisse sortieren**<br/>
+Ursprünglich sollten bei der Suche von Bars die Ergebnisse sortiert werden. Bars, die geöffnet haben und bei denen viele freie Sitzplätze vorhanden sind, sollten zuerst angezeigt werden, wobei Bars die geschlossen haben als letzte angezeigt werden sollten. Zusätzlich sollte eine farbige Markierung Auskunft eben darüber geben. Eine grüne Markierung sollte bedeuten, dass die Bar geöffnet und viele freie Sitzplätze zur Verfügung hat, eine gelbe Markierung, dass die Bar geöffnet und noch wenige freie Sitzplätze zur Verfügung hat und eine rote Markierung, dass die Bar geschlossen hat.<br/>
+Die Implementierung dieser Funktion wäre keine Schwierigkeit, allerdings hat das Team durch vorher genannte Probleme sehr viel Zeit verloren, weshalb diese Sortierung aus Zeitgründen ausgespart wurde.<br/>
+<br/>
+**Restliche in der Ursprungsidee genannte Funktionen**<br/>
+In der Urspurngsidee waren viele weitere Funktionen genannt, die das System benutzerfreundlich oder gar sinnvoll zur realen Anwendung machen würden, allerdings fehlte der Gruppe schlicht ergreifend die Zeit, oder teilweise die Kenntnis (GPS Check-In/-Out Funktion), um diese Funktionen zu implementieren.<br/>
