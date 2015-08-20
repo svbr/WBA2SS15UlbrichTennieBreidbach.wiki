@@ -29,3 +29,7 @@ Der Nachteil der aktuellen Lösung befindet sich jedoch darin, dass sich der Ben
 Eine Lösung dieses Problems wäre nur mit Hilfe von Login-Sessions möglich, deren Implementierung viel Zeit in Anspruch nehmen würde. Da die Zeit allerdings knapp bemessen ist, wäre dies eine weitere Idee für die Zukunft, um den Webservice auszubauen.<br/>
 <br/>
 **Details einer Bar einzeln Löschen**<br/>
+Ein weiterer Diskussionspunkt innerhalb der Gruppe war die Funktion zum Löschen einzelner Details einer Bar. Einerseits wäre sie nicht notwendig, da einzelne Daten ebenfalls mit der Funktion "Bar bearbeiten" gelöscht werden können, indem Eingabefelder freigelassen werden, andererseits wäre eine Implementierung dieser Funktion sinnvoll da möglicherweise nicht für jeden User direkt ersichtlich ist, dass einzelne Daten mit der Funktion "Bar bearbeiten" gelöscht werden können und somit die Benutzerfreundlichkeit zunimmt.<br/>
+Die Entscheidung traf aus Zeitgründen auf die Lösung, eine solche Funktion nicht zu implementieren.<br/>
+<br/>
+**Suche sortieren**<br/>
