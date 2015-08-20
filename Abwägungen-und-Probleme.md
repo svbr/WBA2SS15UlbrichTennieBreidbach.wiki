@@ -1,4 +1,4 @@
-**Probleme bei der Arbeit am Projekt**<br/>
+### Probleme bei der Arbeit am Projekt
 <br/>
 Während der Arbeit an dem Projekt sind mehrere Probleme aufgetreten, wobei die meisten nicht signifikant schwierig zu lösen waren, weshalb hier nur die größten Probleme aufgelistet werden.<br/>
 <br/>
@@ -14,7 +14,7 @@ Ein weiteres Problem stellte der Unterschied zwichen Dienstnutzer und Dienstanbi
 Beim implementieren der Funktion "Bar anlegen" des Dienstnutzers, musste der Content-type von application/x-www-form-urlencoded zu application/json geändert werden, damit der Dienstnutzer die verschickten JSON-Daten lesen kann. Dies führte allerdings zu einem Problem, da sich der Content-type trotz Angabe des Content-type=application/json Parameters nicht änderte. Die Ursache hierfür war AJAX, welches als Standard Content-type application/x-www-form-urlencoded eingespeichert hatte. Nach langem Suchen und viele Stunden später konnte der Fehler endlich gefunden werden und durch ajaxSetup behoben werden.<br/>
 <br/>
 <br/>
-**Abwägungen**<br/>
+### Abwägungen
 <br/>
 **Trennung Barbesucher/-besitzer**<br/>
 Anfangs war eine Trennung für User vorgesehen, nämlich zwischen Barbesitzern und Barbesuchern. Die Barbesitzer sollten, neben den Funktionen der Barbesucher, Bars hinzufügen und löschen, die Sitzplatzzahlen ändern, sowie die Daten der Bar bearbeiten können. Der Barbesucher hätte lediglich Bars suchen und deren Status abrufen können. Nach langer Überlegung ist das Team auf den Entschluss gekommen, diese Trennung nicht zu implementieren, da sie sehr zeitaufwändig wäre und durch eine einfache Abfrage, ob der jeweilige User das Recht hat, die Daten einer Bar zu ändern ein ähnlich akzeptables Ergebnis entsteht. Ein Nachteil ist allerdings, dass nun jeder User Bars hinzufügen kann und in diesem Sinne den Service "missbrauchen" könnte, indem er Bars anlegt, die nicht existieren. Eine Lösung für die Zukunft zu diesem Problem wäre eine Valdidierung seitens des Benutzers, dass er tatsächlich Besitzer einer solchen Bar ist.<br/>
