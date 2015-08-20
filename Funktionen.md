@@ -3,7 +3,7 @@
 **Bei der detaillierten Beschreibung der Funktionen gehen wir davon aus, dass auf der Home-Seite gestartet wird !**<br/>
 <br/>
 **Bar anlegen**<br/>
-Die Funktion "Bar anlegen" fügt der Datenbank eine neue Bar hinzu. Um die Funktion zu nutzen, klickt der User im Header auf "Add Bar". Nun wird er weitergeleitet auf /add. Hier findet der User nun auf der rechten Seite mehrere Eingabefelder. In diese Felder sind die entsprechenden Daten der Bar einzutragen. Im Anschluss klickt der User auf den "Add"-Button. Jetzt liest der Dienstnutzer die Daten aus den Eingabefeldern ein und übergibt sie an den Dienstanbieter. Dieser speichert die neuen Daten widerum in der Datenbank. Die Bar ist nun vollständig angelegt.<br/>
+Die Funktion "Bar anlegen" fügt der Datenbank eine neue Bar hinzu. Um die Funktion zu nutzen, klickt der User im Header auf "Add Bar". Nun wird er weitergeleitet auf /add. Hier muss sich der User nun anmelden, um dann auf der rechten Seite mehrere Eingabefelder vorzufinden. In diese Felder sind die entsprechenden Daten der Bar einzutragen. Im Anschluss klickt der User auf den "Add"-Button. Jetzt liest der Dienstnutzer die Daten aus den Eingabefeldern ein und übergibt sie an den Dienstanbieter. Dieser speichert die neuen Daten widerum in der Datenbank. Die Bar ist nun vollständig angelegt.<br/>
 <br/>
 **User anlegen**<br/>
 Die Funktion "User anlegen" fügt der Datenbank einen neuen User hinzu. Um die Funktion zu nutzen, klickt der User im Header auf "Registrieren". Nun wird er weitergeleitet auf /register. Hier findet der User nun auf der rechten Seite folgende Eingabefelder:<br/>
