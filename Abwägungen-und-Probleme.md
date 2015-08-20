@@ -37,4 +37,4 @@ Ursprünglich sollten bei der Suche von Bars die Ergebnisse sortiert werden. Bar
 Die Implementierung dieser Funktion wäre keine Schwierigkeit, allerdings hat das Team durch vorher genannte Probleme sehr viel Zeit verloren, weshalb diese Sortierung aus Zeitgründen ausgespart wurde.<br/>
 <br/>
 **Restliche in der Ursprungsidee genannte Funktionen**<br/>
-In der Urspurngsidee waren viele weitere Funktionen genannt, die das System benutzerfreundlich oder gar sinnvoll zur realen Anwendung machen würden, allerdings fehlte der Gruppe schlicht ergreifend die Zeit, oder teilweise die Kenntnis (GPS Check-In/-Out Funktion), um diese Funktionen zu implementieren.<br/>
+In der Urspurngsidee waren viele weitere Funktionen genannt, die das System benutzerfreundlich oder gar sinnvoll zur realen Anwendung machen würden, allerdings fehlte der Gruppe schlicht ergreifend die Zeit, oder teilweise die Kenntnis (GPS Check-In/-Out Funktion), um diese Funktionen zu implementieren. An erster Stelle stand, dass der Webservice eine Funktion hat, die dem Problemszenario und dessen Lösung möglichst nahe kommt. Sonstige Feinheiten wurden hinten angestellt.<br/>
