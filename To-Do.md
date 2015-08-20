@@ -1,0 +1,7 @@
+- Bars löschen
+- User löschen
+- User bearbeiten
+- Bars bearbeiten
+- Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen)
+- Profilseite User
+    --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
