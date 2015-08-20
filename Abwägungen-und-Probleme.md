@@ -15,3 +15,8 @@ Beim implementieren der Funktion "Bar anlegen" des Dienstnutzers, musste der Con
 <br/>
 <br/>
 **Abwägungen**<br/>
+<br/>
+**Trennung Barbesucher/-besitzer**<br/>
+Anfangs war eine Trennung für User vorgesehen. Die Trennung zwischen Barbesitzern und Barbesuchern. Die Barbesitzer sollten, neben den Funktionen der Barbesucher, Bars hinzufügen und löschen, die Sitzplatzzahlen ändern, sowie die Daten der Bar bearbeiten können. Der Barbesucher hätte lediglich Bars suchen und deren Status abrufen können. Nach langer Überlegung ist das Team auf den Entschluss gekommen, diese Trennung nicht zu implementieren, da sie sehr zeitaufwändig wäre und durch eine einfache Abfrage, ob der jeweilige User das Recht hat, die Daten einer Bar zu ändern ein ähnlich akzeptables Ergebnis entsteht. Ein Nachteil ist allerdings, dass nun jeder User Bars hinzufügen kann und in diesem Sinne den Service "missbrauchen" könnte, indem er Bars anlegt, die nicht existieren. Eine Lösung für die Zukunft zu diesem Problem wäre eine Valdidierung seitens des Benutzers, dass er tatsächlich Besitzer einer solchen Bar ist.<br/>
+<br/>
+**Login**<br/>
