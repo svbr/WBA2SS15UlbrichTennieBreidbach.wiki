@@ -8,8 +8,8 @@ Nach langem Rätseln und viel verlorener Zeit gab der Fund des Async-Moduls, dan
 Letztendlich wird die aktuell-Funktion nicht benutzt, allerdings wird das async-Modul ebenfalls bei anderen Funktionen, wie z.B. bei der Listenausgabe aller Bars, verwendet.<br/>
 <br/>
 **Keine klare Kenntnis über Unterschied Dienstnutzer/-anbieter**<br/>
-Ein weiteres Problem stellte der Unterschied zwichen Dienstnutzer und Dienstanbieter dar. Dadurch, dass der Unterschied nicht genau bekannt war, wurden zuerst alle Funktionen komplett im Dienstanbieter implementiert, sodass im nachhinein nicht klar war, welche Funktionen der Dienstnutzer benötigt bzw. welche Funktion der Dienstnutzer selbst hat. Der Zeitaufwand an dieser Stelle war an entgegen der Vorstellungen der Gruppe.<br/> 
-Nach mehrfachem recherchieren und wiederholtem Anschauen der Workshops und Input Videos von Herrn Fischer, war dieses Problem gelöst und der Code musste stark abgeändert werden.<br/>
+Ein weiteres Problem stellte der Unterschied zwichen Dienstnutzer und Dienstanbieter dar. Dadurch, dass der Unterschied nicht genau bekannt war, wurden zuerst alle Funktionen komplett im Dienstanbieter implementiert, sodass im nachhinein nicht klar war, welche Funktionen der Dienstnutzer benötigt bzw. welche Funktion der Dienstnutzer selbst hat.<br/> 
+Nach mehrfachem recherchieren und wiederholtem Anschauen der Workshops und Input Videos von Herrn Fischer, war dieses Problem gelöst und der Code musste stark abgeändert werden. Der Zeitaufwand an dieser Stelle war an entgegen der Vorstellungen der Gruppe.<br/>
 <br/>
 **Content-type Problem mit AJAX**<br/>
 Beim implementieren der Funktion "Bar anlegen" des Dienstnutzers, musste der Content-type von application/x-www-form-urlencoded zu application/json geändert werden, damit der Dienstnutzer die verschickten JSON-Daten lesen kann. Dies führte allerdings zu einem Problem, da sich der Content-type trotz Angabe des Content-type=application/json Parameters nicht änderte. Die Ursache hierfür war AJAX, welches als Standard Content-type application/x-www-form-urlencoded eingespeichert hatte.<br/> 
@@ -29,4 +29,3 @@ Der Nachteil der aktuellen Lösung befindet sich jedoch darin, dass sich der Ben
 Eine Lösung dieses Problems wäre nur mit Hilfe von Login-Sessions möglich, deren Implementierung viel Zeit in Anspruch nehmen würde. Da die Zeit allerdings knapp bemessen ist, wäre dies eine weitere Idee für die Zukunft, um den Webservice auszubauen.<br/>
 <br/>
 **Details einer Bar einzeln Löschen**<br/>
-
