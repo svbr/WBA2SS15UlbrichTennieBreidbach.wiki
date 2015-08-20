@@ -2,6 +2,8 @@
 - User löschen
 - User bearbeiten
 - Bars bearbeiten
+- Events hinufügen
+- Getränkekarte hinzufügen
 - Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen)
 - Profilseite User
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
