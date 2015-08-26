@@ -1,5 +1,5 @@
 - Bars löschen [x]
-- User löschen
+- User löschen [x] //Die Bars bleiben aber bestehen!
 - User bearbeiten
 - Bars bearbeiten [x]
 - Events hinufügen
