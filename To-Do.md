@@ -1,10 +1,10 @@
-- Bars löschen
+- Bars löschen [x]
 - User löschen
 - User bearbeiten
-- Bars bearbeiten
+- Bars bearbeiten [x]
 - Events hinufügen
 - Getränkekarte hinzufügen
-- Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen)
+- Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen) [x]
 - Profilseite User
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
 - Suchfunktion Hitbox für geöffnet
