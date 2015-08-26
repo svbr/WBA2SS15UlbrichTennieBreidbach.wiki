@@ -7,5 +7,5 @@
 - Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen) [x]
 - Profilseite User
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
-- Suchfunktion Hitbox für geöffnet
+- Suchfunktion Hitbox für geöffnet [x]
 - Statuscodes
