@@ -1,6 +1,6 @@
 - Bars löschen [x]
 - User löschen [x] //Die Bars bleiben aber bestehen!
-- User bearbeiten
+- User bearbeiten [x]
 - Bars bearbeiten [x]
 - Events hinufügen
 - Events löschen [ ] //z. Zt. Nur im Anbieter
