@@ -3,6 +3,7 @@
 - User bearbeiten
 - Bars bearbeiten [x]
 - Events hinufügen
+- Events löschen [x] //z. Zt. Nur im Anbieter
 - Getränkekarte hinzufügen
 - Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen) [x]
 - Profilseite User
