@@ -10,3 +10,4 @@
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
 - Suchfunktion Hitbox für geöffnet [x]
 - Statuscodes
+- Bild auf er about Seite
