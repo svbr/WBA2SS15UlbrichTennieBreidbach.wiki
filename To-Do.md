@@ -7,7 +7,7 @@
 - Getränkekarte hinzufügen [x]
 - Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen) [x] //getränke fehlen noch --> done
 - Profilseite User
-    --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton
+    --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton [x]
 - Suchfunktion Hitbox für geöffnet [x]
 - Statuscodes
 - Bild auf der about Seite
