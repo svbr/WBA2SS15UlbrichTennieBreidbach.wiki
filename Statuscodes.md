@@ -1,5 +1,6 @@
 **Statuscodes**<br/>
 <br/>
+
 Statuscode | Bedeutung | Vorfall
 --- | --- | ---
 200 | OK | Abrufen einer Ressourcenrepräsentation durch GET
