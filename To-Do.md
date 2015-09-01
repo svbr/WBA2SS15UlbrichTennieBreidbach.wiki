@@ -4,7 +4,7 @@
 - Bars bearbeiten [x]
 - Events hinufügen [x]
 - Events löschen [x] //z. Zt. Nur im Anbieter --> done // aber es werden alle Events gelöscht
-- Getränkekarte hinzufügen [x] // getränkekarte bearbeiten
+- Getränkekarte hinzufügen [x] // getränkekarte bearbeiten --> done
 - Bar Seite bearbeiten (Events, Öffnungszeiten, Sitzplätze usw. anzeigen) [x] //getränke fehlen noch --> done //sitzplätze aktualisieren --> done // login für bearbeitung einrichten[x]
 - Profilseite User
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton [x]
