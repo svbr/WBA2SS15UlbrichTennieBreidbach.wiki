@@ -14,16 +14,16 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /user/{:id}/bars/{:bid}/oeffnungszeiten | put | Aktualisieren der Öffnungszeiten einer Bar | application/json | application/json
 /user/{:id}/bars/{:bid}/getraenkekarte | put | Aktualisieren der Karte einer Bar | application/json | application/json
 /user/{:id}/bars/{:bid}/events | put | Vorhandene Events aktualisieren | application/json | application/json
-/user/{:id}| get | Abrufen des Users | application/json | application/json
-/user| get | Ausgabe aller User | application/json | application/json
-/bars| get | Ausgabe aller Bars | application/json | application/json
-/bars/{:bid}| get | Abrufen der Bar | application/json | application/json
-/bars/{:bid}/getraenkekarte | get | Abrufen der Karte | application/json | application/json
-/bars/{:bid}/oeffnungszeiten | get | Abrufen der Öffnungszeiten einer Bar | application/json | application/json
-/bars/{:bid}/aktuell | get | Abrufen der aktuellen Daten einer Bar | application/json | application/json
-/bars/{:bid}/sitzplaetze | get | Abrufen der Sitzplaetze einer Bar | application/json | application/json
-/bars/{:bid}/events | get | Abrufen der Events einer Bar | application/json | application/json
-/user/{:id}/bars/{:bid} | delete | Löschen einer Bar | application/json | application/json
-/user/{:id} | delete | Löschen eines Users | application/json | application/json
-/user/{:id}/bars/{:bid}/getraenkekarte | delete | Löschen der Getränkekarte einer Bar | application/json | application/json
-/user/{:id}/bars/{:bid}/events | delete | Löschen der Events einer Bar | application/json | application/json
+/user/{:id}| get | Abrufen des Users | - | application/json
+/user| get | Ausgabe aller User | - | application/json
+/bars| get | Ausgabe aller Bars | - | application/json
+/bars/{:bid}| get | Abrufen der Bar | - | application/json
+/bars/{:bid}/getraenkekarte | get | Abrufen der Karte | - | application/json
+/bars/{:bid}/oeffnungszeiten | get | Abrufen der Öffnungszeiten einer Bar | - | application/json
+/bars/{:bid}/aktuell | get | Abrufen der aktuellen Daten einer Bar | - | application/json
+/bars/{:bid}/sitzplaetze | get | Abrufen der Sitzplaetze einer Bar | - | application/json
+/bars/{:bid}/events | get | Abrufen der Events einer Bar | - | application/json
+/user/{:id}/bars/{:bid} | delete | Löschen einer Bar | - | application/json
+/user/{:id} | delete | Löschen eines Users | - | application/json
+/user/{:id}/bars/{:bid}/getraenkekarte | delete | Löschen der Getränkekarte einer Bar | - | application/json
+/user/{:id}/bars/{:bid}/events | delete | Löschen der Events einer Bar | - | application/json
