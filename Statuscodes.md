@@ -1,7 +1,7 @@
 **Statuscodes**<br/>
 <br/>
 Statuscode | Bedeutung | Vorfall
---- | ---
+--- | --- | ---
 200 | OK | Abrufen einer Ressourcenrepräsentation durch GET
 201 | Created | Erzeugen/ändern einer Repräsentation einer Ressource mit POST/PUT
 204 | No Content | Löschen einer Ressourcenrepräsentation mit DELETE
