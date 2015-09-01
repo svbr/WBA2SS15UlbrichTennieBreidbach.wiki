@@ -14,7 +14,7 @@
 <br/>
 **use case** Bar suchen<br/>
 **actors** user<br/>
-**precondition** user registriert UND user angemeldet  _//das hier stimmt nicht_<br/>
+**precondition**<br/>
 **main flow**<br/>
 **1.** user gibt Namen der Bar in Suchleiste ein<br/>
 **2.** user startet die Suche<br/>
