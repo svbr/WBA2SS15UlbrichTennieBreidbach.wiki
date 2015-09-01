@@ -23,7 +23,7 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /bars/{:bid}/aktuell | get | Abrufen der aktuellen Daten einer Bar | - | application/json
 /bars/{:bid}/sitzplaetze | get | Abrufen der Sitzplaetze einer Bar | - | application/json
 /bars/{:bid}/events | get | Abrufen der Events einer Bar | - | application/json
-/user/{:id}/bars/{:bid} | delete | Löschen einer Bar | - | application/json
-/user/{:id} | delete | Löschen eines Users | - | application/json
-/user/{:id}/bars/{:bid}/getraenkekarte | delete | Löschen der Getränkekarte einer Bar | - | application/json
-/user/{:id}/bars/{:bid}/events | delete | Löschen der Events einer Bar | - | application/json
+/user/{:id}/bars/{:bid} | delete | Löschen einer Bar | - | text/html
+/user/{:id} | delete | Löschen eines Users | - | text/html
+/user/{:id}/bars/{:bid}/getraenkekarte | delete | Löschen der Getränkekarte einer Bar | - | text/html
+/user/{:id}/bars/{:bid}/events | delete | Löschen der Events einer Bar | - | text/html
