@@ -9,5 +9,5 @@
 - Profilseite User
     --> Userdaten, Liste der Bars, Verlinkungen zu den Bars, Löschbutton [x]
 - Suchfunktion Hitbox für geöffnet [x]
-- Statuscodes
+- Statuscodes[x]
 - Bild auf der about Seite
